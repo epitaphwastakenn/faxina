@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'">
+  <title>Faxina</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="side-top"><img class="brand-img" src="brand.svg" width="32" height="32" alt="" draggable="false"><span class="brand-name">Faxina</span></div>
+      <nav id="nav" class="nav">
+        <span class="nav-ind" id="navInd"></span>
+        <button data-page="overview"><i data-ico="home" data-size="18"></i><span>Início</span><em data-badge="overview"></em></button>
+        <div class="nav-group">Armazenamento</div>
+        <button data-page="disk"><i data-ico="sunburst" data-size="18"></i><span>Disco</span><em data-badge="disk"></em></button>
+        <button data-page="clean"><i data-ico="broom" data-size="18"></i><span>Limpeza</span><em data-badge="clean"></em></button>
+        <button data-page="large"><i data-ico="weight" data-size="18"></i><span>Arquivos grandes</span><em data-badge="large"></em></button>
+        <button data-page="history"><i data-ico="history" data-size="18"></i><span>Histórico</span><em data-badge="history"></em></button>
+        <div class="nav-group">Desempenho</div>
+        <button data-page="boost"><i data-ico="bolt" data-size="18"></i><span>PC Boost</span><em data-badge="boost"></em></button>
+        <button data-page="memory"><i data-ico="memory" data-size="18"></i><span>Memória</span><em data-badge="memory"></em></button>
+        <button data-page="monitor"><i data-ico="activity" data-size="18"></i><span>Monitor</span><em data-badge="monitor"></em></button>
+        <div class="nav-group">Apps</div>
+        <button data-page="apps"><i data-ico="grid" data-size="18"></i><span>Aplicativos</span><em data-badge="apps"></em></button>
+        <button data-page="ai"><i data-ico="bot" data-size="18"></i><span>IA</span><em data-badge="ai"></em></button>
+      </nav>
+      <div class="side-foot">
+        <button class="nav-btn" data-page="settings"><i data-ico="sliders" data-size="18"></i><span>Configurações</span></button>
+        <div id="adminSlot"></div>
+      </div>
+    </aside>
+    <section class="content">
+      <header class="topbar">
+        <div class="crumb" id="crumb"></div>
+        <div class="task" id="taskLabel"></div>
+        <div class="sp"></div>
+        <span class="pill" id="freePill"></span>
+        <div class="top-progress" id="topProgress"><i></i></div>
+      </header>
+      <main id="main"></main>
+    </section>
+  </div>
+  <div id="ctx"></div>
+  <div id="tip"></div>
+  <div id="modalRoot"></div>
+  <div id="toasts"></div>
+  <script src="theme.js"></script>
+  <script src="icons.js"></script>
+  <script src="core.js"></script>
+  <script src="charts.js"></script>
+  <script src="pages/overview.js"></script>
+  <script src="pages/disk.js"></script>
+  <script src="pages/clean.js"></script>
+  <script src="pages/large.js"></script>
+  <script src="pages/history.js"></script>
+  <script src="pages/boost.js"></script>
+  <script src="pages/monitor.js"></script>
+  <script src="pages/memory.js"></script>
+  <script src="pages/apps.js"></script>
+  <script src="pages/ai.js"></script>
+  <script src="pages/settings.js"></script>
+  <script src="boot.js"></script>
+</body>
+</html>

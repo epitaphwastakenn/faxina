@@ -1,0 +1,16 @@
+node_modules/
+dist/
+shots/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# extras
+native/*.exe
+*.log
+android/.idea/
+android/*.iml
+android/captures/
+*.jks
+*.keystore
