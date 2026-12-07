@@ -18,7 +18,8 @@ Tudo roda localmente. O app não envia nada para a internet.
 
 Na página de [releases](https://github.com/epitaphwastakenn/faxina/releases/latest) há duas opções:
 
-- `Faxina Setup x.y.z.exe`: instalador, com atalho no Menu Iniciar.
+- `Faxina-Setup-x.y.z.exe`: instalador, com atalho no Menu Iniciar.
+- `Faxina-Android-x.y.z.apk`: o app Android, para instalar direto no celular.
 - `Faxina-x.y.z-portable.exe`: roda sem instalar.
 
 Os executáveis não são assinados, então o Windows SmartScreen pode avisar na primeira vez ("Mais informações" → "Executar assim mesmo").
